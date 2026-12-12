@@ -8,6 +8,9 @@
     "backgroundColor": "#07182A",
     "ios": {
       "supportsTablet": true
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
     }
   }
 }

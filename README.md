@@ -4,9 +4,11 @@ A small iOS app about orca ecotypes, and an experiment in building software with
 
 ## Run it on your iPhone
 
-1. Install [Expo Go](https://expo.dev/go) from the App Store.
-2. On a computer with Node 22 or newer: `npm install`, then `npm start`.
-3. Scan the QR code with your iPhone's camera.
+Install [Expo Go](https://expo.dev/go) from the App Store, then use either route.
+
+**Without a computer.** Add an Expo access token to this repository as an Actions secret named `EXPO_TOKEN`. After that, every pull request gets a comment with a QR code, and every merge to `main` publishes an update. Scan the QR code with your iPhone's camera, or sign in to Expo Go and pick the project.
+
+**With a computer.** With Node 22 or newer: `npm install`, then `npm start`, and scan the QR code.
 
 ## Develop
 

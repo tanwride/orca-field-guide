@@ -14,6 +14,7 @@ A small iOS app about orca ecotypes, built with Expo (React Native, TypeScript).
 - `App.tsx` holds all screens for now.
 - `src/data/` holds bundled content. `ecotypes.ts` is the only data source.
 - `src/lib/` holds pure logic with no React or React Native imports.
+- `scripts/` holds small Node scripts used by the workflows, with tests next to them as `*.test.mjs`.
 - `docs/architecture.md` explains the design. `RISK.md` defines how risky a change is.
 
 ## Rules

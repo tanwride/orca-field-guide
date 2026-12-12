@@ -29,4 +29,14 @@ The goal is a loop where a person only writes outcomes and approves risky change
 | Babysit | An agent fixes CI failures, up to three attempts | Not built |
 | Review | A second agent reviews the diff and assigns a risk label | Not built |
 | Gate | Low risk merges automatically; high risk waits for a person | Not built |
-| Deploy | Each pull request gets an Expo Go preview; merging publishes an update | Not built |
+| Deploy | Each pull request gets an Expo Go preview; merging publishes an update | Built, not yet run with a real token |
+
+## Deploy
+
+The app ships as Expo over-the-air updates, opened in Expo Go. There is no App Store build yet.
+
+- `.github/workflows/preview.yml` publishes every pull request to an Expo branch named `pr-<number>` and comments a QR code.
+- `.github/workflows/deploy.yml` publishes `main` after every merge, once the typecheck and tests pass.
+- Both need an `EXPO_TOKEN` repository secret. Without it they skip and report a notice instead of failing.
+- `runtimeVersion` uses the `sdkVersion` policy so the update's runtime matches the SDK that Expo Go runs. Change this before making a store or development build.
+- The Expo project ID is not committed yet. The workflows link the project at run time (`eas init`) and `scripts/expo-config.mjs` sets the update URL from it. Once the ID is known, commit it to `app.json` under `expo.extra.eas.projectId` together with `expo.updates.url`.
