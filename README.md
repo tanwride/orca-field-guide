@@ -15,4 +15,6 @@ Install [Expo Go](https://expo.dev/go) from the App Store, then use either route
 - `npm run check` runs the typecheck and unit tests.
 - `npm run bundle` builds the iOS bundle, as CI does.
 
+**Factory builds.** Add a `CLAUDE_CODE_OAUTH_TOKEN` (or `ANTHROPIC_API_KEY`) Actions secret. Then open an issue with the "Factory task" template and add the `factory` label: an agent builds it and opens a pull request.
+
 See [docs/architecture.md](docs/architecture.md) for how the app and the factory fit together, and [RISK.md](RISK.md) for how changes are gated.
