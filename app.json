@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Orca Field Guide",
+    "slug": "orca-field-guide",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07182A",
+    "ios": {
+      "supportsTablet": true
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    }
+  }
+}
